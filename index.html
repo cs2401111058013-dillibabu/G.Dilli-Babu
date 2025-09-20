@@ -1,0 +1,161 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>G. Dilli Babu - Portfolio</title>
+  <style>
+    * { margin:0; padding:0; box-sizing:border-box; }
+    body { font-family: Arial, sans-serif; line-height:1.6; color:#333; overflow-x:hidden; }
+
+    nav {
+      position: fixed; top:0; width:100%;
+      background: linear-gradient(135deg,#667eea 0%,#764ba2 100%);
+      z-index:1000; padding:1rem 0;
+    }
+    .nav-container {
+      max-width:1200px; margin:0 auto;
+      display:flex; justify-content:space-between; align-items:center; padding:0 2rem;
+    }
+    .logo { font-size:1.8rem; font-weight:bold; color:white; text-decoration:none; }
+    .nav-links { display:flex; list-style:none; gap:2rem; }
+    .nav-links a { color:white; text-decoration:none; }
+    .nav-links a:hover { color:#ffd700; }
+
+    .hero {
+      height:100vh;
+      background: linear-gradient(135deg,#667eea,#764ba2,#f093fb);
+      display:flex; align-items:center; justify-content:center; text-align:center;
+      color:white; padding:2rem;
+    }
+    .hero h1 { font-size:3rem; margin-bottom:1rem; }
+    .hero .subtitle { font-size:1.3rem; margin-bottom:2rem; }
+    .cta-button {
+      background: linear-gradient(45deg,#ff6b6b,#ffd93d);
+      color:white; padding:1rem 2rem; border-radius:50px;
+      text-decoration:none;
+    }
+
+    .about { padding:5rem 2rem; background:#f5f7fa; }
+    .container { max-width:1200px; margin:0 auto; }
+    .section-title { text-align:center; font-size:2.5rem; margin-bottom:3rem; }
+    .about-content {
+      display:grid; grid-template-columns:1fr 2fr; gap:2rem; align-items:center;
+    }
+    .profile-img {
+      width:280px; height:280px; border-radius:50%; object-fit:cover;
+      border:8px solid #667eea; box-shadow:0 10px 25px rgba(0,0,0,0.1);
+    }
+    .about-text { font-size:1.1rem; color:#555; }
+    .about-text h3 { color:#667eea; margin-bottom:1rem; }
+
+    .skills { padding:5rem 2rem; background: linear-gradient(135deg,#667eea,#764ba2); color: white; }
+    .skills-grid { display:grid; grid-template-columns: repeat(auto-fit, minmax(220px,1fr)); gap:1.5rem; margin-top:2rem; }
+    .skill-card { background: rgba(255,255,255,0.1); padding:1.5rem; border-radius:15px; text-align:center; }
+
+    .projects { padding:5rem 2rem; background:#ffe8d6; }
+    .projects-grid { display:grid; grid-template-columns: repeat(auto-fit, minmax(300px,1fr)); gap:2rem; }
+    .project-card { background:white; border-radius:12px; overflow:hidden; box-shadow: 0 8px 20px rgba(0,0,0,0.1); }
+    .project-img {
+      height:160px;
+      background: linear-gradient(45deg,#667eea,#764ba2);
+      color:white; display:flex; align-items:center; justify-content:center; font-size:1.5rem;
+    }
+    .project-info { padding:1.5rem; }
+
+    .contact { padding:5rem 2rem; background: linear-gradient(135deg,#667eea,#764ba2); color:white; }
+    .contact-content { display:grid; grid-template-columns:1fr 1fr; gap:2rem; }
+    .contact-form { background: rgba(255,255,255,0.1); padding:1.5rem; border-radius:12px; }
+    .form-group { margin-bottom:1rem; }
+    input, textarea { width:100%; padding:0.8rem; border:none; border-radius:8px; }
+    .submit-btn { background: linear-gradient(45deg,#ff6b6b,#ffd93d); color:white; border:none; padding:1rem; border-radius:8px; cursor:pointer; }
+
+    @media(max-width:768px){
+      .about-content { grid-template-columns:1fr; text-align:center; }
+      .contact-content { grid-template-columns:1fr; }
+    }
+  </style>
+</head>
+<body>
+  <nav>
+    <div class="nav-container">
+      <a href="#home" class="logo">G.D.B</a>
+      <ul class="nav-links">
+        <li><a href="#home">Home</a></li>
+        <li><a href="#about">About</a></li>
+        <li><a href="#skills">Skills</a></li>
+        <li><a href="#projects">Projects</a></li>
+        <li><a href="#contact">Contact</a></li>
+      </ul>
+    </div>
+  </nav>
+
+  <section id="home" class="hero">
+    <div>
+      <h1>G. Dilli Babu</h1>
+      <p class="subtitle">AI & Web Development Enthusiast</p>
+      <a href="#about" class="cta-button">Explore My Work</a>
+    </div>
+  </section>
+
+  <section id="about" class="about">
+    <div class="container">
+      <h2 class="section-title">About Me</h2>
+      <div class="about-content">
+        <div>
+          <img src="https://i.postimg.cc/8zRzjZYJ/IMG-20250920-111930.jpg" alt="G. Dilli Babu" class="profile-img">
+        </div>
+        <div class="about-text">
+          <h3>Hello! I'm G. Dilli Babu</h3>
+          <p>I'm <strong>G. Dilli Babu</strong>, currently pursuing my <strong>BSc Computer Science (2nd Year)</strong> at <strong>LNG College</strong>. Passionate about <strong>Artificial Intelligence</strong> and <strong>Web Development</strong>, I love building creative projects that combine design and technology.</p>
+          <p>My goal is to continuously learn, innovate, and create meaningful solutions that have a real-world impact.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="skills" class="skills">
+    <div class="container">
+      <h2 class="section-title">My Skills</h2>
+      <div class="skills-grid">
+        <div class="skill-card"><h3>🤖 AI Development</h3><p>Machine Learning, Deep Learning, Neural Networks</p></div>
+        <div class="skill-card"><h3>🌐 Web Development</h3><p>HTML, CSS, JavaScript, React, Node.js</p></div>
+        <div class="skill-card"><h3>🐍 Python</h3><p>Data analysis, Automation, AI Libraries</p></div>
+        <div class="skill-card"><h3>📊 Data Science</h3><p>Visualization & prediction modelling</p></div>
+      </div>
+    </div>
+  </section>
+
+  <section id="projects" class="projects">
+    <div class="container">
+      <h2 class="section-title">My Projects</h2>
+      <div class="projects-grid">
+        <div class="project-card"><div class="project-img">🧠</div><div class="project-info"><h3>AI Chatbot</h3><p>Built a chatbot with NLP and ML models.</p></div></div>
+        <div class="project-card"><div class="project-img">🌟</div><div class="project-info"><h3>Portfolio Website</h3><p>Responsive personal portfolio with animations.</p></div></div>
+        <div class="project-card"><div class="project-img">📱</div><div class="project-info"><h3>AI Mobile App</h3><p>Mobile app with ML-based recommendations.</p></div></div>
+      </div>
+    </div>
+  </section>
+
+  <section id="contact" class="contact">
+    <div class="container">
+      <h2 class="section-title">Get In Touch</h2>
+      <div class="contact-content">
+        <div>
+          <p>📧 dillibabu@example.com</p>
+          <p>📱 +91 12345 67890</p>
+          <p>📍 Chennai, Tamil Nadu, India</p>
+        </div>
+        <div class="contact-form">
+          <form onsubmit="event.preventDefault(); alert('Thanks for reaching out!'); this.reset();">
+            <div class="form-group"><input type="text" placeholder="Your Name" required></div>
+            <div class="form-group"><input type="email" placeholder="Your Email" required></div>
+            <div class="form-group"><textarea rows="5" placeholder="Your Message" required></textarea></div>
+            <button type="submit" class="submit-btn">Send Message</button>
+          </form>
+        </div>
+      </div>
+    </div>
+  </section>
+</body>
+</html>
